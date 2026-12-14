@@ -43,6 +43,7 @@
     "url": "https://abuemiraerp.github.io/",
     "image": "https://abuemiraerp.github.io/assets/images/abu-emira.jpg",
     "sameAs": ["https://www.linkedin.com/in/abuemira"],
+    "worksFor": { "@type": "Organization", "name": "AI CFO Hub", "url": "https://aicfohub.app", "description": "Financial intelligence for CFOs and accountants" },
     "knowsAbout": ["Odoo", "ERP implementation", "Financial consulting", "Project management"],
     "areaServed": ["Saudi Arabia", "GCC", "Egypt"]
   }
@@ -249,6 +250,11 @@ nav.scrolled { box-shadow: var(--shadow); }
   transition: color .2s, background .2s;
 }
 .nav-links a:hover { color:var(--primary); background:var(--primary-bg); }
+.nav-links a { white-space:nowrap; }
+@media(min-width:769px) and (max-width:1100px){
+  .nav-links { gap:2px; }
+  .nav-links a { padding:6px 8px; font-size:.76rem; }
+}
 
 .nav-cta {
   background: var(--primary) !important;
@@ -547,7 +553,11 @@ h2.sec-title {
 ═══════════════════════════════════════════ */
 #services { background:var(--bg); }
 .svc-cta { text-align:center; margin-top:40px; }
-#fin-intel { background:var(--surface2); }
+#ai-cfo-hub { background:var(--surface2); }
+.hub-meta { text-align:center; font-size:.8rem; color:var(--muted); margin-top:24px; }
+.hub-cta { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:20px; }
+a.trust-badge { text-decoration:none; color:var(--primary); border-color:var(--primary); }
+a.trust-badge:hover { background:var(--primary-bg); }
 .fi-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:8px; }
 .fi-item { background:var(--surface); border:1.5px solid var(--border); border-radius:var(--r-xl); padding:28px 24px; }
 .fi-item h3 { font-family:var(--font-h); font-size:1rem; font-weight:700; color:var(--text); margin-bottom:8px; }
@@ -1398,6 +1408,7 @@ footer {
     <li><a href="#services" data-en="Services" data-ar="خدماتي">Services</a></li>
     <li><a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a></li>
     <li><a href="#experience" data-en="Experience" data-ar="الخبرة">Experience</a></li>
+    <li><a href="#ai-cfo-hub" data-en="AI CFO Hub" data-ar="AI CFO Hub">AI CFO Hub</a></li>
     <li><a href="#testimonials" data-en="Testimonials" data-ar="التوصيات">Testimonials</a></li>
     <li><a href="#blog" data-en="Blog" data-ar="المقالات">Blog</a></li>
     <li><a href="https://calendly.com/abuemira/30min" target="_blank" class="nav-cta" data-en="Book a Call" data-ar="احجز مكالمة">Book a Call</a></li>
@@ -1440,6 +1451,7 @@ footer {
         <a href="#projects" class="btn-outline" data-en="View 80+ Projects →" data-ar="← استعرض 80+ مشروع">View 80+ Projects →</a>
       </div>
       <div class="trust-badges">
+        <a href="#ai-cfo-hub" class="trust-badge" data-en="🚀 Founder, AI CFO Hub" data-ar="🚀 مؤسس AI CFO Hub">🚀 Founder, AI CFO Hub</a>
         <div class="trust-badge" data-en="🟣 Odoo Official Certified" data-ar="🟣 شريك Odoo معتمد رسمياً">🟣 Odoo Official Certified</div>
         <div class="trust-badge" data-en="✅ 50+ Certifications" data-ar="✅ 50+ شهادة احترافية">✅ 50+ Certifications</div>
         <div class="trust-badge" data-en="🌍 Egypt · KSA · UAE · GCC" data-ar="🌍 مصر · السعودية · الإمارات · الخليج">🌍 Egypt · KSA · UAE · GCC</div>
@@ -2626,6 +2638,29 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeCS();})
         <h2 class="sec-title rev rev-d1" data-en="Professional Experience" data-ar="الخبرة والمسيرة المهنية">Professional Experience</h2>
         <div class="tl rev rev-d2">
 
+          <!-- 0. Current Position — Founder, AI CFO Hub -->
+          <div class="tl-item">
+            <div class="tl-current-badge" data-en="Current Position" data-ar="المنصب الحالي"><span class="pulse"></span> Current Position</div>
+            <div class="tl-header">
+              <h4 data-en="Founder" data-ar="المؤسس">Founder</h4>
+              <span class="tl-date-badge">2026 – Present</span>
+            </div>
+            <div class="tl-co">
+              <a href="#ai-cfo-hub" style="color:inherit;text-decoration:none;">AI CFO Hub · aicfohub.app</a>
+            </div>
+            <ul class="tl-bullets">
+              <li data-en="Built and launched AI CFO Hub, a financial intelligence product for CFOs, accountants and Odoo partners" data-ar="بناء وإطلاق AI CFO Hub، منتج ذكاء مالي للمديرين الماليين والمحاسبين وشركاء أودو">Built and launched AI CFO Hub, a financial intelligence product for CFOs, accountants and Odoo partners</li>
+              <li data-en="Read-only Odoo connector plus Excel / CSV / PDF import, with statements that tie to the general ledger" data-ar="ربط مع أودو للقراءة فقط، واستيراد من Excel / CSV / PDF، وقوائم تطابق دفتر الأستاذ">Read-only Odoo connector plus Excel / CSV / PDF import, with statements that tie to the general ledger</li>
+              <li data-en="Rule-based engine computes every figure; AI writes the CFO commentary only" data-ar="محرك بقواعد ثابتة يحسب كل رقم، والذكاء الاصطناعي يكتب تعليق المدير المالي فقط">Rule-based engine computes every figure; AI writes the CFO commentary only</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tl-tag">Product</span>
+              <span class="tl-tag">FP&amp;A</span>
+              <span class="tl-tag">Odoo 12–20</span>
+              <span class="tl-tag">AI</span>
+            </div>
+          </div>
+
           <!-- 1. Current Position — Independent Consultant -->
           <div class="tl-item">
             <div class="tl-current-badge" data-en="Current Position" data-ar="المنصب الحالي"><span class="pulse"></span> Current Position</div>
@@ -3206,42 +3241,51 @@ document.addEventListener('keydown', function(e) {
 });
 </script>
 
-<!-- ═══ FINANCIAL INTELLIGENCE — EARLY ACCESS ═══ -->
-<section id="fin-intel">
+<!-- ═══ AI CFO HUB — FOUNDER PRODUCT ═══ -->
+<section id="ai-cfo-hub">
   <div class="inner">
-    <div class="eyebrow rev" data-en="Coming soon · Early access" data-ar="قريبًا · وصول مبكر">Coming soon · Early access</div>
-    <h2 class="sec-title rev rev-d1" data-en="Financial Intelligence for CFOs" data-ar="ذكاء مالي للمديرين الماليين">Financial Intelligence for CFOs</h2>
-    <p class="sec-desc rev rev-d2" data-en="An AI-driven financial intelligence product I am building on top of Odoo." data-ar="منتج ذكاء مالي مدعوم بالذكاء الاصطناعي أعمل على بنائه فوق Odoo.">An AI-driven financial intelligence product I am building on top of Odoo.</p>
+    <div class="eyebrow rev" data-en="Founder · Live product" data-ar="مؤسس · منتج متاح الآن">Founder · Live product</div>
+    <h2 class="sec-title rev rev-d1" data-en="AI CFO Hub — <em>financial intelligence</em> for CFOs" data-ar="AI CFO Hub — <em>ذكاء مالي</em> للمديرين الماليين">AI CFO Hub — <em>financial intelligence</em> for CFOs</h2>
+    <p class="sec-desc rev rev-d2" data-en="The product I built from 12+ years between the general ledger and Odoo. Connect Odoo read-only, or upload from any ERP, and get the analysis a full finance team would build, with every number tied back to the ledger." data-ar="المنتج الذي بنيته من أكثر من 12 عامًا بين دفتر الأستاذ وأودو. اربط أودو للقراءة فقط، أو ارفع بياناتك من أي نظام ERP، واحصل على تحليل فريق مالي كامل، وكل رقم يطابق دفتر الأستاذ.">The product I built from 12+ years between the general ledger and Odoo. Connect Odoo read-only, or upload from any ERP, and get the analysis a full finance team would build, with every number tied back to the ledger.</p>
     <div class="fi-grid rev rev-d2">
       <div class="fi-item">
+        <div class="svc-icon">📑</div>
+        <h3 data-en="Statements that tie to the ledger" data-ar="قوائم تطابق دفتر الأستاذ">Statements that tie to the ledger</h3>
+        <p data-en="Income statement, balance sheet and cash flow from posted entries, each number one click from its journal entry." data-ar="قائمة الدخل والمركز المالي والتدفقات النقدية من القيود المرحّلة، وكل رقم على بعد نقرة من قيده.">Income statement, balance sheet and cash flow from posted entries, each number one click from its journal entry.</p>
+      </div>
+      <div class="fi-item">
         <div class="svc-icon">📊</div>
-        <h3 data-en="KPI monitoring" data-ar="متابعة مؤشرات الأداء">KPI monitoring</h3>
-        <p data-en="Key financial KPIs tracked continuously from your Odoo data." data-ar="متابعة مستمرة لمؤشرات الأداء المالية الرئيسية من بيانات Odoo.">Key financial KPIs tracked continuously from your Odoo data.</p>
+        <h3 data-en="Ratios, Z-Score &amp; DuPont" data-ar="النسب وZ-Score وDuPont">Ratios, Z-Score &amp; DuPont</h3>
+        <p data-en="70+ financial ratios with their formulas, Altman Z distress zone and DuPont return-on-equity breakdown." data-ar="أكثر من 70 نسبة مالية بمعادلاتها، ومنطقة التعثر بمؤشر Altman Z، وتفكيك العائد على حقوق الملكية بتحليل DuPont.">70+ financial ratios with their formulas, Altman Z distress zone and DuPont return-on-equity breakdown.</p>
+      </div>
+      <div class="fi-item">
+        <div class="svc-icon">🧮</div>
+        <h3 data-en="DCF valuation &amp; scenarios" data-ar="التقييم DCF والسيناريوهات">DCF valuation &amp; scenarios</h3>
+        <p data-en="Discounted cash-flow valuation with visible assumptions, plus best, base and worst case side by side." data-ar="تقييم بالتدفقات النقدية المخصومة بافتراضات ظاهرة، وأفضل حالة وأساسية وأسوأ حالة جنبًا إلى جنب.">Discounted cash-flow valuation with visible assumptions, plus best, base and worst case side by side.</p>
       </div>
       <div class="fi-item">
         <div class="svc-icon">💧</div>
-        <h3 data-en="Cash-flow forecasting" data-ar="توقع التدفقات النقدية">Cash-flow forecasting</h3>
-        <p data-en="Cash-flow forecasts built on your actual Odoo transactions." data-ar="توقعات للتدفقات النقدية مبنية على معاملاتك الفعلية في Odoo.">Cash-flow forecasts built on your actual Odoo transactions.</p>
+        <h3 data-en="Cash, forecasting &amp; ageing" data-ar="النقدية والتوقعات والأعمار">Cash, forecasting &amp; ageing</h3>
+        <p data-en="Cash forecasts from your own history, working capital, and receivables and payables ageing." data-ar="توقعات النقدية من تاريخك أنت، ورأس المال العامل، وأعمار الذمم المدينة والدائنة.">Cash forecasts from your own history, working capital, and receivables and payables ageing.</p>
+      </div>
+      <div class="fi-item">
+        <div class="svc-icon">🧾</div>
+        <h3 data-en="Zakat, VAT &amp; IFRS" data-ar="الزكاة والضريبة وIFRS">Zakat, VAT &amp; IFRS</h3>
+        <p data-en="Zakat base, VAT return and IFRS statements built from the same numbers." data-ar="وعاء الزكاة وإقرار ضريبة القيمة المضافة وقوائم IFRS من الأرقام نفسها.">Zakat base, VAT return and IFRS statements built from the same numbers.</p>
       </div>
       <div class="fi-item">
         <div class="svc-icon">✨</div>
-        <h3 data-en="AI insights from Odoo data" data-ar="رؤى بالذكاء الاصطناعي من بيانات Odoo">AI insights from Odoo data</h3>
-        <p data-en="Plain-language insights generated from your Odoo data." data-ar="رؤى بلغة واضحة مستخرجة من بيانات Odoo.">Plain-language insights generated from your Odoo data.</p>
+        <h3 data-en="AI CFO commentary &amp; board packs" data-ar="قراءة المدير المالي وحزم المجلس">AI CFO commentary &amp; board packs</h3>
+        <p data-en="The engine computes, the AI only writes the commentary. Export to PowerPoint, Word, PDF and Excel." data-ar="المحرك يحسب، والذكاء الاصطناعي يكتب التعليق فقط. تصدير إلى PowerPoint وWord وPDF وExcel.">The engine computes, the AI only writes the commentary. Export to PowerPoint, Word, PDF and Excel.</p>
       </div>
     </div>
-    <div class="svc-cta rev">
-      <a href="#contact" class="btn-primary" id="fi-early-access" data-en="Join early access →" data-ar="← انضم للوصول المبكر">Join early access →</a>
+    <p class="hub-meta rev" data-en="Odoo 12–20 read-only · Any ERP via Excel / CSV / PDF · Arabic &amp; English" data-ar="أودو 12–20 للقراءة فقط · أي نظام ERP عبر Excel / CSV / PDF · بالعربية والإنجليزية">Odoo 12–20 read-only · Any ERP via Excel / CSV / PDF · Arabic &amp; English</p>
+    <div class="svc-cta hub-cta rev">
+      <a href="https://aicfohub.app/en/demo" data-href-en="https://aicfohub.app/en/demo" data-href-ar="https://aicfohub.app/ar/demo" target="_blank" rel="noopener" class="btn-primary" data-en="Try the live demo, no sign-up →" data-ar="← جرّب العرض التجريبي بدون تسجيل">Try the live demo, no sign-up →</a>
+      <a href="https://aicfohub.app/en" data-href-en="https://aicfohub.app/en" data-href-ar="https://aicfohub.app/ar" target="_blank" rel="noopener" class="btn-outline" data-en="Visit aicfohub.app ↗" data-ar="زيارة aicfohub.app ↗">Visit aicfohub.app ↗</a>
     </div>
   </div>
 </section>
-<script>
-document.getElementById('fi-early-access').addEventListener('click', () => {
-  const msg = document.getElementById('cf-message');
-  if (msg && !msg.value.trim()) msg.value = document.documentElement.getAttribute('lang') === 'ar'
-    ? 'أرغب في الانضمام للوصول المبكر لمنتج الذكاء المالي.'
-    : "I'd like to join early access for the Financial Intelligence product.";
-});
-</script>
 
 <!-- ═══ TESTIMONIALS ═══ -->
 <section id="testimonials">
@@ -3686,7 +3730,7 @@ function setLang(lang) {
     const txt = isAr ? el.dataset.ar : el.dataset.en;
     if (!txt) return;
     // If it's a button/link/label — set innerHTML (allows emojis & <br>)
-    if (['BUTTON','A','LABEL','DIV','P','H2','H3','H4','SPAN'].includes(el.tagName)) {
+    if (['BUTTON','A','LABEL','DIV','P','H2','H3','H4','SPAN','LI'].includes(el.tagName)) {
       // Preserve child elements (dots, spans) for hero-badge
       if (el.classList.contains('hero-badge')) {
         const dot = el.querySelector('.dot');
@@ -3810,10 +3854,16 @@ function setLang(lang) {
   const expTitle = document.querySelector('#experience h2.sec-title');
   if (expTitle) expTitle.innerHTML = isAr ? 'الخبرة والمسيرة المهنية' : 'Professional Experience';
 
-  const currentBadge = document.querySelector('.tl-current-badge');
-  if (currentBadge) currentBadge.innerHTML = isAr
-    ? '<span class="pulse"></span> المنصب الحالي'
-    : '<span class="pulse"></span> Current Position';
+  document.querySelectorAll('.tl-current-badge').forEach(b => {
+    b.innerHTML = isAr
+      ? '<span class="pulse"></span> المنصب الحالي'
+      : '<span class="pulse"></span> Current Position';
+  });
+
+  // Language-specific external links (e.g. aicfohub.app/en ↔ /ar)
+  document.querySelectorAll('[data-href-en]').forEach(a => {
+    a.href = isAr ? a.dataset.hrefAr : a.dataset.hrefEn;
+  });
 
   // "Read Full Case Study" links in grid (re-render)
   document.querySelectorAll('.cs-read-more').forEach(el => {
@@ -3870,7 +3920,7 @@ function setLang(lang) {
       'إدارة الرواتب والتخليص الجمركي وتحليل انحرافات التكاليف وتقديرات التدفق النقدي',
     ]
   };
-  document.querySelectorAll('.tl-bullets li').forEach((li, i) => {
+  document.querySelectorAll('.tl-bullets li:not([data-en])').forEach((li, i) => {
     const txt = isAr ? expBullets.ar[i] : expBullets.en[i];
     if (txt) li.innerHTML = txt;
   });
